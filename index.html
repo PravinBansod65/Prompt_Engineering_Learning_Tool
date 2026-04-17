@@ -560,7 +560,7 @@
             showTyping();
 
             try {
-                const res = await fetch('https://prompt-engineering-learning-tool.onrender.com/', {
+                const res = await fetch('https://prompt-engineering-learning-tool.onrender.com/api', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({ prompt: userContent, history })
